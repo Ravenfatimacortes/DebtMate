@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/accpref"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:shadowColor="#FF66B2"
+            android:shadowDx="20"
+            android:shadowRadius="10"
+            android:text="Registration"
+            android:fontFamily="@font/neovibes"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+        <EditText
+            android:id="@+id/EnterFullname"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/sephiregular"
+            android:textStyle="bold"
+            android:hint="Fullname"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/EnterEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/sephiregular"
+            android:textStyle="bold"
+            android:hint="Email"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/EnterPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/sephiregular"
+            android:textStyle="bold"
+            android:hint="Password"
+            android:inputType="textPassword" />
+
+        <TextView
+            android:id="@+id/validationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Password must contain:"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            android:fontFamily="@font/sephiregular"/>
+
+        <TextView
+            android:id="@+id/lowercaseValidation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✗ A lowercase letter"
+            android:textColor="#FF0000"
+            android:textSize="12sp"
+            android:fontFamily="@font/sephiregular"/>
+
+
+        <TextView
+            android:id="@+id/numberValidation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✗ A number"
+            android:textColor="#FF0000"
+            android:textSize="12sp"
+            android:fontFamily="@font/sephiregular"/>
+
+        <TextView
+            android:id="@+id/lengthValidation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✗ Minimum 8 characters"
+            android:textColor="#FF0000"
+            android:textSize="12sp"
+            android:fontFamily="@font/sephiregular"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/cancelButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:fontFamily="@font/merich"
+                android:textColor="@color/white"
+                android:backgroundTint="#808080"
+                android:textSize="16sp"
+                android:layout_marginEnd="10dp" />
+
+            <Button
+                android:id="@+id/submitButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Submit"
+                android:fontFamily="@font/merich"
+                android:textColor="@color/white"
+                android:backgroundTint="#FF66B2"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"
+                android:enabled="false" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Don't have an account?"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>
